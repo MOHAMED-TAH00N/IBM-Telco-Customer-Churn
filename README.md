@@ -143,11 +143,7 @@ The average difference is **$13.18**. Welch's t-test confirmed a statistically s
 
 ## Power BI Dashboard
 
-<p align="center">
-  <img src="PowerBI/dashboard_screenshot.png" alt="Power BI Dashboard Preview" width="100%">
-</p>
-
-
+![Power BI Dashboard Preview](PowerBI/dashboard_screenshot.png)
 
 **Download the dashboard file:** [`PowerBI/Telco_Churn_Dashboard.pbix`](PowerBI/Telco_Churn_Dashboard.pbix)
 
